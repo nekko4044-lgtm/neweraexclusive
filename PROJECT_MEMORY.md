@@ -13,3 +13,4 @@
 - Catalog hero: `app/[locale]/catalog/page.tsx`. Decorative full-screen title layer must not intercept clicks; breadcrumb sits above it.
 - Required catalog videos are tracked exceptions to `*.mp4` in `.gitignore`: `public/videos/hero-desktop.mp4`, `hero-mobile-lite.mp4`. Keep the responsive static posters visible while video loads or fails.
 - Browser checks: actual clicks on catalog breadcrumb, logo, all six menu entries; mobile RU/EN/AR; fresh WebKit without cache; portrait bounding box must have positive dimensions.
+- Blog releases share a date across EN/RU/AR. The scheduled build runs Mondays at 06:00 UTC and exports only posts due by build time, including in the sitemap.

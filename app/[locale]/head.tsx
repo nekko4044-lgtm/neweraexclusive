@@ -18,7 +18,7 @@ export default function Head() {
       addressCountry: 'AE',
       addressRegion: 'Dubai',
     },
-    sameAs: ['https://www.instagram.com/newera_uae', 'https://parametrika.ae'],
+    sameAs: ['https://www.instagram.com/newera.dxb/', 'https://parametrika.ae'],
     knowsAbout: ['Interior Design', 'Luxury Fit-out', 'Bespoke Furniture', 'Exclusive Materials'],
     brand: {
       '@type': 'Brand',

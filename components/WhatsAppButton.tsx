@@ -1,11 +1,9 @@
 'use client'
 
 import { useState } from 'react'
-import { useLocale } from 'next-intl'
 
 const WA_NUMBER  = '971502541717'
-const IG_RU      = 'https://www.instagram.com/newera_uae/'
-const IG_INTL    = 'https://www.instagram.com/newera.uae/'
+const INSTAGRAM_URL = 'https://www.instagram.com/newera.dxb/'
 
 function SocialBtn({
   href, label, children,
@@ -42,13 +40,11 @@ function SocialBtn({
 }
 
 export default function WhatsAppButton() {
-  const locale = useLocale()
-  const igUrl = locale === 'ru' ? IG_RU : IG_INTL
   return (
     <div className="fixed bottom-6 right-6 z-50 flex flex-col gap-3 items-end">
 
       {/* Instagram */}
-      <SocialBtn href={igUrl} label="Instagram">
+      <SocialBtn href={INSTAGRAM_URL} label="Instagram">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
           <rect x="2" y="2" width="20" height="20" rx="6" stroke="#C9A84C" strokeWidth="1.6"/>
           <circle cx="12" cy="12" r="4.5" stroke="#C9A84C" strokeWidth="1.6"/>

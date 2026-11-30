@@ -26,7 +26,7 @@ export async function generateMetadata({
   if (!post) return {}
 
   return {
-    title: post.title,
+    title: post.seoTitle ?? post.title,
     description: post.excerpt,
     alternates: {
       canonical: `${BASE}/${locale}/blog/${slug}/`,
@@ -34,7 +34,7 @@ export async function generateMetadata({
     openGraph: {
       type: 'article',
       siteName: 'New Era Exclusive',
-      title: post.title,
+      title: post.seoTitle ?? post.title,
       description: post.excerpt,
       url: `${BASE}/${locale}/blog/${slug}/`,
       publishedTime: post.date,
@@ -126,6 +126,7 @@ export default async function BlogPostPage({
               font-body text-base leading-[1.85] text-cream/65
               [&_h2]:font-display [&_h2]:text-2xl [&_h2]:md:text-3xl [&_h2]:font-light [&_h2]:text-cream [&_h2]:mt-12 [&_h2]:mb-5
               [&_h3]:font-display [&_h3]:text-xl [&_h3]:font-light [&_h3]:text-cream/90 [&_h3]:mt-8 [&_h3]:mb-4
+              [&_table]:mb-6 [&_table]:w-full [&_th]:text-start [&_td]:align-top [&_th]:p-2 [&_td]:p-2 [&_tr]:border-b [&_tr]:border-gold/20
               [&_p]:mb-6
               [&_ul]:mb-6 [&_ul]:pl-5 [&_ul]:list-disc [&_ul]:marker:text-gold/60
               [&_ol]:mb-6 [&_ol]:pl-5 [&_ol]:list-decimal [&_ol]:marker:text-gold/60
